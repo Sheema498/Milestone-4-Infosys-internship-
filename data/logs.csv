@@ -1,0 +1,4 @@
+timestamp,level,service,message,response_time,status
+2026-03-25 10:00:00,INFO,Auth,Login success,120,200
+2026-03-25 10:01:00,ERROR,Payment,Transaction failed,300,500
+2026-03-25 10:02:00,WARN,API,Slow response,450,200
